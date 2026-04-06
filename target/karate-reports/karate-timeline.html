@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"api\/TC01_GET_ProductsList[1:8]","start":1775477681895,"end":1775477683388,"title":"api\/TC01_GET_ProductsList[1:8] 07:14:41.895-07:14:43.388 GET all products list and validate response structure"},{"id":2,"group":1,"content":"api\/TC02_POST_SearchProduct[1:8]","start":1775477684507,"end":1775477685310,"title":"api\/TC02_POST_SearchProduct[1:8] 07:14:44.507-07:14:45.310 POST search product with keyword 'top' and validate matching results"},{"id":3,"group":1,"content":"api\/TC02_POST_SearchProduct[2:30]","start":1775477685320,"end":1775477685800,"title":"api\/TC02_POST_SearchProduct[2:30] 07:14:45.320-07:14:45.800 POST search product with numeric keyword returns empty or partial results"},{"id":4,"group":1,"content":"api\/TC03_PUT_UpdateAccount[1:12]","start":1775477686094,"end":1775477687486,"title":"api\/TC03_PUT_UpdateAccount[1:12] 07:14:46.094-07:14:47.486 Register user, update account via PUT, then clean up"},{"id":5,"group":1,"content":"api\/TC04_DELETE_Account[1:11]","start":1775477687882,"end":1775477689021,"title":"api\/TC04_DELETE_Account[1:11] 07:14:47.882-07:14:49.021 Register user and delete account via DELETE"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

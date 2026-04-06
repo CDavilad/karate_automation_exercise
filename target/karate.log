@@ -1,0 +1,1226 @@
+07:11:26.243 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+07:11:28.633 [main] DEBUG com.intuit.karate - request:
+1 > GET https://automationexercise.com/api/productsList
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+
+
+07:11:29.568 [main] DEBUG com.intuit.karate - response time in milliseconds: 928
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:11:30 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JkeBASG9x%2BXZFxVoAo%2F7lfxsWYBMjte4sFdIdcnN8gnCaISaGgmfvX3lcvPPHLakEb%2B5cxj%2FAVEOWUOO5xxUK0L%2B3feoGUpxkDxp9Bj3B%2BHameu79MJg2ZSQsqUNDdT02iT2oab%2FMZ2B"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=317
+1 < CF-RAY: 9e80b208af883405-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 4, "name": "Stylish Dress", "price": "Rs. 1500", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 19, "name": "Sleeveless Unicorn Patch Gown - Pink", "price": "Rs. 1050", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 20, "name": "Cotton Mull Embroidered Dress", "price": "Rs. 1190", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 21, "name": "Blue Cotton Indie Mickey Dress", "price": "Rs. 1530", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 22, "name": "Long Maxi Tulle Fancy Dress Up Outfits -Pink", "price": "Rs. 1600", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 23, "name": "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi", "price": "Rs. 1100", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 28, "name": "Pure Cotton V-Neck T-Shirt", "price": "Rs. 1299", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 29, "name": "Green Side Placket Detail T-Shirt", "price": "Rs. 1000", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 30, "name": "Premium Polo T-Shirts", "price": "Rs. 1500", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 31, "name": "Pure Cotton Neon Green Tshirt", "price": "Rs. 850", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 38, "name": "Rose Pink Embroidered Maxi Dress", "price": "Rs. 2300", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 39, "name": "Cotton Silk Hand Block Print Saree", "price": "Rs. 3000", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 40, "name": "Rust Red Linen Saree", "price": "Rs. 3500", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 41, "name": "Beautiful Peacock Blue Cotton Linen Saree", "price": "Rs. 5000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 43, "name": "GRAPHIC DESIGN MEN T SHIRT - BLUE", "price": "Rs. 1389", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}]}
+
+07:11:29.755 [main] INFO  com.intuit.karate - [print] Total products returned: 34 
+07:11:31.173 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 18
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=top
+
+07:11:31.962 [main] DEBUG com.intuit.karate - response time in milliseconds: 786
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:11:32 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dJAnSq7nR%2Fn6P6ienChiYdW7A0z2ZTTsoQq8AOtTlR8tKxb6UyN8T70G631v3efDPUjzZ9KEhnElpahiG5rtHkK00VCbqpzEYoVL0cXQO30IXqV9hfeKEDM%2Bt6qbNDTvV03HgAIDxHZB"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=271
+1 < CF-RAY: 9e80b2165d7c4f2a-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}]}
+
+07:11:31.976 [main] INFO  com.intuit.karate - [print] Products found for keyword "top": 14 
+07:11:32.030 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 39
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=xyznonexistentproduct123
+
+07:11:33.383 [main] DEBUG com.intuit.karate - response time in milliseconds: 1350
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:11:33 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tNnIcT%2BUJ4ANxSVGM2uM2zLoHSekGGsybTQCQRdt0NPoLn7tCh8wykx580HTkNaBXkTNiHFevkNnrR9MPK%2F%2F%2FDQautIkUyHDd1ITvUymvxLZlsh1Fd9fa0CpTa2pQP78wLi3TECq8ZY6"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=262
+1 < CF-RAY: 9e80b21f7a9b3398-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": []}
+
+07:11:33.390 [main] INFO  com.intuit.karate - [print] Products found for unknown keyword: 0 
+07:11:33.900 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 325
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Put+User&email=karate_put_1775477493864%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=PutUser&company=Karate+Corp&address1=100+Test+Avenue&address2=Floor+2&country=India&zipcode=560001&state=Karnataka&city=Bangalore&mobile_number=9900000001
+
+07:11:34.718 [main] DEBUG com.intuit.karate - response time in milliseconds: 817
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:11:35 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JVZ%2FPqAmC8whCPOj61oLjp7YIRugy2j7WeDe%2FBnW%2F5%2F4nzglp4obVUkOm2xT4LDVpJ41DrSi2u2UZHhszPZUUlN2SYHpTiMvnvnkgXDi9RAZGkEvAzVNyY9mpEqz5DSb%2BH8UDAyllGtf"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=11,cfOrigin;dur=289
+1 < CF-RAY: 9e80b228baeeb3c7-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:11:34.725 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_put_1775477493864@testkarate.com 
+07:11:34.743 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://automationexercise.com/api/updateAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 334
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+name=Karate+Updated+User&email=karate_put_1775477493864%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=Updated&company=Updated+Corp&address1=200+Updated+Street&address2=Suite+300&country=India&zipcode=400001&state=Maharashtra&city=Mumbai&mobile_number=9900000002
+
+07:11:35.222 [main] DEBUG com.intuit.karate - response time in milliseconds: 477
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:11:35 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: PUT, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5FP7fIWEiMrLWQfEyTW4Y6K3XJDc5yNh70%2F6JzjwAyC6jxTdYrA4lXEsN0PW4Z%2BCzJkwqcymtv6oXgQ5dXZRz3PqqpTcnYp0SAEmd%2ByUghFCvSfnyEwwIVxzrRhzIyk08gUexz27u2Ro"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=170
+2 < CF-RAY: 9e80b22c9ccca581-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "User updated!"}
+
+07:11:35.227 [main] INFO  com.intuit.karate - [print] PUT: user updated successfully 
+07:11:35.230 [main] DEBUG com.intuit.karate - request:
+3 > DELETE https://automationexercise.com/api/deleteAccount
+3 > Content-Type: application/x-www-form-urlencoded
+3 > Content-Length: 70
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+email=karate_put_1775477493864%40testkarate.com&password=Karate%401234
+
+07:11:35.545 [main] DEBUG com.intuit.karate - response time in milliseconds: 310
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:11:36 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, OPTIONS
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GRFVmfdFbQvypKrDioDUDp0bopylgTfQ2RzzoiMz%2BvxL3XKhRlPu8t2scYEb27RY74lyk9aQvbVce3fvBNhy0w4lZOHBX02NLvzgxS4WkZVaZ2fnzxaky5s2J9mnMn6L7faARmy7BjqA"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=99
+3 < CF-RAY: 9e80b22f682bd484-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:11:35.555 [main] INFO  com.intuit.karate - [print] Cleanup: user deleted → karate_put_1775477493864@testkarate.com 
+07:11:36.149 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 331
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Delete+User&email=karate_del_1775477496124%40testkarate.com&password=Delete%401234&title=Mrs&birth_date=20&birth_month=8&birth_year=1990&firstname=Karate&lastname=Delete&company=Delete+Corp&address1=300+Remove+Road&address2=&country=United+States&zipcode=10001&state=New+York&city=New+York+City&mobile_number=1234567890
+
+07:11:36.856 [main] DEBUG com.intuit.karate - response time in milliseconds: 707
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:11:37 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=My%2BNV%2FnUsLjjG5qW%2FkEW6nvYZesDZwwbNe%2F1DTD4Yc7oZQJ%2FrVCmLTUUDxpXJDXxAz8BbP0iZpkyVjU8Q8T9mgrliE50qEeEuaHAZG7hk8NUqsS5yz%2Bzd%2ByBumCtAlyCWOhkVpifh3M%2F"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=141
+1 < CF-RAY: 9e80b2368a117479-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:11:36.862 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_del_1775477496124@testkarate.com 
+07:11:36.865 [main] DEBUG com.intuit.karate - request:
+2 > DELETE https://automationexercise.com/api/deleteAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 70
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+email=karate_del_1775477496124%40testkarate.com&password=Delete%401234
+
+07:11:37.449 [main] DEBUG com.intuit.karate - response time in milliseconds: 584
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:11:38 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: DELETE, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jrMO1L4jgK1CQON34H3%2BkwotP6pgbyZuDurFurjPj1dOozdTyvGytRjrnWALDFdoIbeQ5ChCFnMgesNq2Igf%2B382G2QPooEf%2Bx69HwXjxXAP9i%2FMYM2HYotw%2F2oeNMwRL6YcU%2BsAgUTs"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=301
+2 < CF-RAY: 9e80b2397e514032-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:11:37.452 [main] INFO  com.intuit.karate - [print] DELETE: user account deleted successfully 
+07:11:37.455 [main] DEBUG com.intuit.karate - request:
+3 > GET https://automationexercise.com/api/getUserDetailByEmail?email=karate_del_1775477496124%40testkarate.com
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+
+
+07:11:37.995 [main] DEBUG com.intuit.karate - response time in milliseconds: 538
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:11:38 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: PUT, GET, OPTIONS, DELETE, POST
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MdRXBsCT0fvMsBmGuR7Do%2FUwOY77bzfUpbHbNeXz%2Bz92WgswmPynciqBRS0zMd%2BLqaz7CikoK16iE9SAuKJ6I3F6GHcatfIAcC1oCXw2XPYT96Z4Ss0YOjSTnYeAFe%2FkD%2FcWp9zvKnJO"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=287
+3 < CF-RAY: 9e80b23d4e85571f-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 404, "message": "Account not found with this email, try another email!"}
+
+07:11:38.000 [main] ERROR com.intuit.karate - classpath:api/TC04_DELETE_Account.feature:58
+And match response.message == 'Account not found!'
+match failed: EQUALS
+  $ | not equal (STRING:STRING)
+  'Account not found with this email, try another email!'
+  'Account not found!'
+
+classpath:api/TC04_DELETE_Account.feature:58
+07:12:09.336 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+07:12:11.869 [main] DEBUG com.intuit.karate - request:
+1 > GET https://automationexercise.com/api/productsList
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+
+
+07:12:12.572 [main] DEBUG com.intuit.karate - response time in milliseconds: 696
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:12:13 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vJ2dJNBYYFbHfQyvx4z6DSjHpdJwaoNT8n6AGfPsuDj7%2FWej5LmuaEdOrMN9xZxjqNEDcH%2BWNIBtWv9HJboWvM28kEAD3YJXTTxYB5EFAinV87C1Xyl89GVv6CFm2SBSpgIzCJLr3eZS"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=11,cfOrigin;dur=310
+1 < CF-RAY: 9e80b3155968d9e5-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 4, "name": "Stylish Dress", "price": "Rs. 1500", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 19, "name": "Sleeveless Unicorn Patch Gown - Pink", "price": "Rs. 1050", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 20, "name": "Cotton Mull Embroidered Dress", "price": "Rs. 1190", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 21, "name": "Blue Cotton Indie Mickey Dress", "price": "Rs. 1530", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 22, "name": "Long Maxi Tulle Fancy Dress Up Outfits -Pink", "price": "Rs. 1600", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 23, "name": "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi", "price": "Rs. 1100", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 28, "name": "Pure Cotton V-Neck T-Shirt", "price": "Rs. 1299", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 29, "name": "Green Side Placket Detail T-Shirt", "price": "Rs. 1000", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 30, "name": "Premium Polo T-Shirts", "price": "Rs. 1500", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 31, "name": "Pure Cotton Neon Green Tshirt", "price": "Rs. 850", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 38, "name": "Rose Pink Embroidered Maxi Dress", "price": "Rs. 2300", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 39, "name": "Cotton Silk Hand Block Print Saree", "price": "Rs. 3000", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 40, "name": "Rust Red Linen Saree", "price": "Rs. 3500", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 41, "name": "Beautiful Peacock Blue Cotton Linen Saree", "price": "Rs. 5000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 43, "name": "GRAPHIC DESIGN MEN T SHIRT - BLUE", "price": "Rs. 1389", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}]}
+
+07:12:12.822 [main] INFO  com.intuit.karate - [print] Total products returned: 34 
+07:12:14.207 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 18
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=top
+
+07:12:14.729 [main] DEBUG com.intuit.karate - response time in milliseconds: 520
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:12:15 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=j7LyeeE7zE73b%2Bl67wqAUFcwEtkJ5qVdRHlR%2BSqApqrVu5rLfmMgY%2FR0XBiMoTrqgXKguJAqRXfNQm4LIL7hMBNk3xR60nIiXmICOeqdBiXXU8SowJkFXZLqkSr9Va99Yz3I%2FkqiOJMu"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=279
+1 < CF-RAY: 9e80b3234c5db3b9-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}]}
+
+07:12:14.759 [main] INFO  com.intuit.karate - [print] Products found for keyword "top": 14 
+07:12:14.859 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 39
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=xyznonexistentproduct123
+
+07:12:15.175 [main] DEBUG com.intuit.karate - response time in milliseconds: 314
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:12:15 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: PUT, GET, OPTIONS, DELETE, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EAv%2F1SLAQgmmxJvw76nrCbeNMJRE1OyMylAsljNB%2BBAWk8Pbkp6DjqlOes5E9cvL%2B0gV6HvZ0jXS69rgrvB9oGgcxe1vpGotTBDBdLQgFUkiIFMtDfoADDPn3uu%2BpAOeIGEdYuuTLekF"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=76
+1 < CF-RAY: 9e80b32759594c2b-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": []}
+
+07:12:15.180 [main] INFO  com.intuit.karate - [print] Products found for unknown keyword: 0 
+07:12:15.501 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 325
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Put+User&email=karate_put_1775477535464%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=PutUser&company=Karate+Corp&address1=100+Test+Avenue&address2=Floor+2&country=India&zipcode=560001&state=Karnataka&city=Bangalore&mobile_number=9900000001
+
+07:12:16.027 [main] DEBUG com.intuit.karate - response time in milliseconds: 524
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:12:16 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: OPTIONS, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KU5%2BhYPrquMVkJE2VBvukUjnhPj5NCygqfxFJOhBkgBRHfyT4lIX5Qe9rA16LGhBXQMtvVgFRHs3rDZZGHhibo8SNrEBQTMgzaWVmRrojXXhPIpmoRWEhwszFxZ4DzfDT36HLwzPY1Ax"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=267
+1 < CF-RAY: 9e80b32b5f3867de-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:12:16.032 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_put_1775477535464@testkarate.com 
+07:12:16.042 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://automationexercise.com/api/updateAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 334
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+name=Karate+Updated+User&email=karate_put_1775477535464%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=Updated&company=Updated+Corp&address1=200+Updated+Street&address2=Suite+300&country=India&zipcode=400001&state=Maharashtra&city=Mumbai&mobile_number=9900000002
+
+07:12:16.371 [main] DEBUG com.intuit.karate - response time in milliseconds: 328
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:12:17 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: PUT, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=d%2FF6%2B%2FK%2FUGikQUNqvofm3hB6F%2FWem%2Bum8foh7IDC8dae4d1NlqQWiobcM71y8YODfqm6UYACHKyroaKMVAxEvVkqHL6SwLe7SyPC%2BS3pEert7HQFcTBfiadTWR%2Fh0QcZS0qSdn4KDOt%2B"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=145
+2 < CF-RAY: 9e80b32e5b975c76-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "User updated!"}
+
+07:12:16.376 [main] INFO  com.intuit.karate - [print] PUT: user updated successfully 
+07:12:16.380 [main] DEBUG com.intuit.karate - request:
+3 > DELETE https://automationexercise.com/api/deleteAccount
+3 > Content-Type: application/x-www-form-urlencoded
+3 > Content-Length: 70
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+email=karate_put_1775477535464%40testkarate.com&password=Karate%401234
+
+07:12:16.685 [main] DEBUG com.intuit.karate - response time in milliseconds: 303
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:12:17 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, OPTIONS
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uZV0nuH6PEEY9VMEuFoZim40myboGoUqyY3ceoqvq3m4nXOxttuB6iJRuSk29PNzH0h3vuOahmgFshQxRtwSd7Y3aEZe2neAitIqhJsaZpeRRemZCcC2TIwW4XUB1KvgLsIHqPsTGUM3"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=84
+3 < CF-RAY: 9e80b3309997ed34-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:12:16.691 [main] INFO  com.intuit.karate - [print] Cleanup: user deleted → karate_put_1775477535464@testkarate.com 
+07:12:17.026 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 331
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Delete+User&email=karate_del_1775477537012%40testkarate.com&password=Delete%401234&title=Mrs&birth_date=20&birth_month=8&birth_year=1990&firstname=Karate&lastname=Delete&company=Delete+Corp&address1=300+Remove+Road&address2=&country=United+States&zipcode=10001&state=New+York&city=New+York+City&mobile_number=1234567890
+
+07:12:17.566 [main] DEBUG com.intuit.karate - response time in milliseconds: 538
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:12:18 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: OPTIONS, POST
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WAwP6hDivk8I6l%2BDlaIlxJWRRDnhixj3O2A4HxgAQaruHSU0kZy6eThNKT%2F3JURlyl5MwC7qgmafw86RoM8%2B81CYGI4gpzeBWiyul%2Fz2XxKswBod27AaIrhaVckwghag%2BQXctJMP%2FED1"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=285
+1 < CF-RAY: 9e80b334ebee9cf8-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:12:17.571 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_del_1775477537012@testkarate.com 
+07:12:17.575 [main] DEBUG com.intuit.karate - request:
+2 > DELETE https://automationexercise.com/api/deleteAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 70
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+email=karate_del_1775477537012%40testkarate.com&password=Delete%401234
+
+07:12:17.852 [main] DEBUG com.intuit.karate - response time in milliseconds: 275
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:12:18 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: DELETE, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9AiYHJQK8cSBGRyy7LeiTHxS2c3EqHsGAA2Sru2XzO%2Fv2WzhcE6NxSQxoOHRdBPj4mv5o%2BXo%2BOrEkSDrs7VH%2B%2BqgIsHnxoryCguDCAhbLjeYJ5%2BkU2Ov79lY1XALkVorB9uffb5SeRqV"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=96
+2 < CF-RAY: 9e80b337ef46ae3f-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:12:17.856 [main] INFO  com.intuit.karate - [print] DELETE: user account deleted successfully 
+07:12:17.860 [main] DEBUG com.intuit.karate - request:
+3 > GET https://automationexercise.com/api/getUserDetailByEmail?email=karate_del_1775477537012%40testkarate.com
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+
+
+07:12:18.160 [main] DEBUG com.intuit.karate - response time in milliseconds: 298
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:12:18 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: PUT, GET, OPTIONS, DELETE, POST
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=O3AFuPk0Wv4wlrQpwgPaK1W0KnBkoKXpn46QFDv0prO4GLq3lUE6khthZxfLh%2Fe3nmechppswjCc21QjWFts0ke3TTpjSNAQMyvSVuj0lWykycfuaTTNg2%2BPGcBPL0k5JbFCok7Etawf"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=80
+3 < CF-RAY: 9e80b339d9f13346-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 404, "message": "Account not found with this email, try another email!"}
+
+07:12:18.163 [main] ERROR com.intuit.karate - classpath:api/TC04_DELETE_Account.feature:58
+And match response.message == 'Account not found!'
+match failed: EQUALS
+  $ | not equal (STRING:STRING)
+  'Account not found with this email, try another email!'
+  'Account not found!'
+
+classpath:api/TC04_DELETE_Account.feature:58
+07:14:09.984 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+07:14:12.497 [main] DEBUG com.intuit.karate - request:
+1 > GET https://automationexercise.com/api/productsList
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+
+
+07:14:13.313 [main] DEBUG com.intuit.karate - response time in milliseconds: 807
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:14 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YJYsh4sln9%2BPQStQvALUOHu6uHdrcWIoo%2BsIvnxo%2Bk%2FbrmMItaTdP5G1o2INXu7vxn4cJpdU0%2FNj8MG6Uhy%2FUEHPIoNaDXzc8ESGzQWbWiOU7n%2BYEMM01aHaI0U2%2FZURhGrqM5VJTjHw"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=294
+1 < CF-RAY: 9e80b60838c0de1b-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 4, "name": "Stylish Dress", "price": "Rs. 1500", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 19, "name": "Sleeveless Unicorn Patch Gown - Pink", "price": "Rs. 1050", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 20, "name": "Cotton Mull Embroidered Dress", "price": "Rs. 1190", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 21, "name": "Blue Cotton Indie Mickey Dress", "price": "Rs. 1530", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 22, "name": "Long Maxi Tulle Fancy Dress Up Outfits -Pink", "price": "Rs. 1600", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 23, "name": "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi", "price": "Rs. 1100", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 28, "name": "Pure Cotton V-Neck T-Shirt", "price": "Rs. 1299", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 29, "name": "Green Side Placket Detail T-Shirt", "price": "Rs. 1000", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 30, "name": "Premium Polo T-Shirts", "price": "Rs. 1500", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 31, "name": "Pure Cotton Neon Green Tshirt", "price": "Rs. 850", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 38, "name": "Rose Pink Embroidered Maxi Dress", "price": "Rs. 2300", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 39, "name": "Cotton Silk Hand Block Print Saree", "price": "Rs. 3000", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 40, "name": "Rust Red Linen Saree", "price": "Rs. 3500", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 41, "name": "Beautiful Peacock Blue Cotton Linen Saree", "price": "Rs. 5000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 43, "name": "GRAPHIC DESIGN MEN T SHIRT - BLUE", "price": "Rs. 1389", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}]}
+
+07:14:13.524 [main] INFO  com.intuit.karate - [print] Total products returned: 34 
+07:14:14.802 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 18
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=top
+
+07:14:15.099 [main] DEBUG com.intuit.karate - response time in milliseconds: 296
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:15 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=q41MjjuOHfmeKlg9T%2B97laIWpP9jKnXtEgPmksgrEYbwoJDzGp9my1R7r2V9f4FvFTKznFewhI2jZ1lIQ8%2BZPGFCR%2Fg9xVhkirt0YHR7OcR6oPcdPCFmyE5XpoMCQEAHVkBqxGwqnbbT"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=90
+1 < CF-RAY: 9e80b614af206978-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}]}
+
+07:14:15.104 [main] INFO  com.intuit.karate - [print] Products found for keyword "top": 14 
+07:14:15.169 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 39
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=xyznonexistentproduct123
+
+07:14:15.473 [main] DEBUG com.intuit.karate - response time in milliseconds: 303
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:16 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JVl8XoF5Eyi5gfVPI%2Bd50C68O57Wh%2FftPFapSMVwXA7OVFRwNOAqEqLnoYfSBN7kdsM7Erawk9cAcbpDnyEMN7sTTIOR8vesQFSDgOU0h6XVoPhtBAAX6UCxV%2FCcYoB27X%2F3ypxpm4K2"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=70
+1 < CF-RAY: 9e80b6173913b25a-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": []}
+
+07:14:15.478 [main] INFO  com.intuit.karate - [print] Products found for unknown keyword: 0 
+07:14:15.726 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 325
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Put+User&email=karate_put_1775477655694%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=PutUser&company=Karate+Corp&address1=100+Test+Avenue&address2=Floor+2&country=India&zipcode=560001&state=Karnataka&city=Bangalore&mobile_number=9900000001
+
+07:14:16.198 [main] DEBUG com.intuit.karate - response time in milliseconds: 470
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:16 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sQL6igaE2VQNSakmc7mA1L1JexsMNtVrdjVLPkXj7dEiusDj9f2BfsG6TNrIm0w8EFFbU7XW4uuJPFRvf7K6ieT96bM8fNDuUhK%2BY1nqQw9upyS4QxqRcZ0Ko6IHq3uGOk%2FMgvgMufTb"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=254
+1 < CF-RAY: 9e80b61a89042b26-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:14:16.204 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_put_1775477655694@testkarate.com 
+07:14:16.213 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://automationexercise.com/api/updateAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 334
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+name=Karate+Updated+User&email=karate_put_1775477655694%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=Updated&company=Updated+Corp&address1=200+Updated+Street&address2=Suite+300&country=India&zipcode=400001&state=Maharashtra&city=Mumbai&mobile_number=9900000002
+
+07:14:16.743 [main] DEBUG com.intuit.karate - response time in milliseconds: 527
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:14:17 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: PUT, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lXVPgXb7%2BV1WEhRNtIeUjcTSvnCOYYirKMBjZBycCCrPGfQFwkysEDn93PfqGanXbMRoA93Rn5CJRbplmWrTTgWrBLGUHUwhE%2FvcCEQJXrhilcTFk%2BeTSE5s0b7B52UYhFjrMpmlYNp3"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=313
+2 < CF-RAY: 9e80b61d9a0eeeeb-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "User updated!"}
+
+07:14:16.747 [main] INFO  com.intuit.karate - [print] PUT: user updated successfully 
+07:14:16.751 [main] DEBUG com.intuit.karate - request:
+3 > DELETE https://automationexercise.com/api/deleteAccount
+3 > Content-Type: application/x-www-form-urlencoded
+3 > Content-Length: 70
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+email=karate_put_1775477655694%40testkarate.com&password=Karate%401234
+
+07:14:17.296 [main] DEBUG com.intuit.karate - response time in milliseconds: 544
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:14:18 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, OPTIONS
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KrYCRvq3%2BApwtSI40BmfMBNgaR0xmaXqikrILJIY5spbSrx2CisTmcR7GLQicePHp6v1VtBXfGZkTw7mb9jDJLAeKhxFbmGGB6L9x%2FDdowMXWLeJlYdE%2FzORhJKcQQFPBRkXtK%2F3AYzh"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=7,cfOrigin;dur=281
+3 < CF-RAY: 9e80b6213f6074b6-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:14:17.301 [main] INFO  com.intuit.karate - [print] Cleanup: user deleted → karate_put_1775477655694@testkarate.com 
+07:14:17.770 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 331
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Delete+User&email=karate_del_1775477657731%40testkarate.com&password=Delete%401234&title=Mrs&birth_date=20&birth_month=8&birth_year=1990&firstname=Karate&lastname=Delete&company=Delete+Corp&address1=300+Remove+Road&address2=&country=United+States&zipcode=10001&state=New+York&city=New+York+City&mobile_number=1234567890
+
+07:14:18.069 [main] DEBUG com.intuit.karate - response time in milliseconds: 296
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:18 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ljP3tVaLOshVsxB6eT8WpZYGq%2B0wJXF5gLpKedixDnTSGLgukilWhm%2FAsv3n6maKqcVVOJp1bZsFNSLn9RU4n%2B3nv55p8qe9PRB5WznXKd%2F%2BLtbBuug9ilEYHEgq6TEnjZIVaNSFxkIP"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=83
+1 < CF-RAY: 9e80b6275b781afb-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:14:18.071 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_del_1775477657731@testkarate.com 
+07:14:18.074 [main] DEBUG com.intuit.karate - request:
+2 > DELETE https://automationexercise.com/api/deleteAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 70
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+email=karate_del_1775477657731%40testkarate.com&password=Delete%401234
+
+07:14:18.408 [main] DEBUG com.intuit.karate - response time in milliseconds: 331
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:14:19 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: DELETE, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GgREpjJ5x6vg3ulv%2BzvS8ioIS2II3cpBIeostdeaYa4UsNYQ3Ef81MxP7ybAtlep5Mnc3%2BVL1W77puy4wXrclcEOR%2BsdoOyHXAuZ4SVWxgAU2ycY0MI7sKuqJOIM7mRqang7NJZ25hbR"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=117
+2 < CF-RAY: 9e80b6293988f471-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:14:18.412 [main] INFO  com.intuit.karate - [print] DELETE: user account deleted successfully 
+07:14:18.419 [main] DEBUG com.intuit.karate - request:
+3 > GET https://automationexercise.com/api/getUserDetailByEmail?email=karate_del_1775477657731%40testkarate.com
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+
+
+07:14:18.881 [main] DEBUG com.intuit.karate - response time in milliseconds: 461
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:14:19 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, PUT, POST, OPTIONS, GET
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=H8R49zmTA1AGRrWYPXILElJMIeimQ7P20aiQXDBeHFNIEoFN00zry0y78q%2BeSzgL8hkhqns06BJ5EXHCJwSDyQKkOL3RjYgsAjCfJaDQ6M6IsA3pUhPtPQ%2B23u%2B%2BA10u1ESrquTVGdWt"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=287
+3 < CF-RAY: 9e80b62b2f314f21-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 404, "message": "Account not found with this email, try another email!"}
+
+07:14:18.885 [main] INFO  com.intuit.karate - [print] Verification: account confirmed deleted (responseCode 404) 
+07:14:40.309 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+07:14:42.399 [main] DEBUG com.intuit.karate - request:
+1 > GET https://automationexercise.com/api/productsList
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+
+
+07:14:43.148 [main] DEBUG com.intuit.karate - response time in milliseconds: 744
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:43 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Euukr7dqnqaOFc4POSNnjO6kryoeqMIIABegOJGWNaKatlT55osb13ePtD8QKgl626X5FHZXgMzsy%2F2WekjXTuFpK%2B%2FSBVzxLyZ0q2GpcpmYEiuWJ7UNIMroAlpQAU7L%2F%2FAg%2BnKlXja0"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=336
+1 < CF-RAY: 9e80b6c27b9d1670-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 2, "name": "Men Tshirt", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 3, "name": "Sleeveless Dress", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 4, "name": "Stylish Dress", "price": "Rs. 1500", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 19, "name": "Sleeveless Unicorn Patch Gown - Pink", "price": "Rs. 1050", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 20, "name": "Cotton Mull Embroidered Dress", "price": "Rs. 1190", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 21, "name": "Blue Cotton Indie Mickey Dress", "price": "Rs. 1530", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 22, "name": "Long Maxi Tulle Fancy Dress Up Outfits -Pink", "price": "Rs. 1600", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 23, "name": "Sleeveless Unicorn Print Fit & Flare Net Dress - Multi", "price": "Rs. 1100", "brand": "Biba", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 28, "name": "Pure Cotton V-Neck T-Shirt", "price": "Rs. 1299", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 29, "name": "Green Side Placket Detail T-Shirt", "price": "Rs. 1000", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 30, "name": "Premium Polo T-Shirts", "price": "Rs. 1500", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 31, "name": "Pure Cotton Neon Green Tshirt", "price": "Rs. 850", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}, {"id": 33, "name": "Soft Stretch Jeans", "price": "Rs. 799", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 35, "name": "Regular Fit Straight Jeans", "price": "Rs. 1200", "brand": "H&M", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 37, "name": "Grunt Blue Slim Fit Jeans", "price": "Rs. 1400", "brand": "Polo", "category": {"usertype": {"usertype": "Men"}, "category": "Jeans"}}, {"id": 38, "name": "Rose Pink Embroidered Maxi Dress", "price": "Rs. 2300", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Dress"}}, {"id": 39, "name": "Cotton Silk Hand Block Print Saree", "price": "Rs. 3000", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 40, "name": "Rust Red Linen Saree", "price": "Rs. 3500", "brand": "Biba", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 41, "name": "Beautiful Peacock Blue Cotton Linen Saree", "price": "Rs. 5000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Saree"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 43, "name": "GRAPHIC DESIGN MEN T SHIRT - BLUE", "price": "Rs. 1389", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Men"}, "category": "Tshirts"}}]}
+
+07:14:43.372 [main] INFO  com.intuit.karate - [print] Total products returned: 34 
+07:14:44.777 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 18
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=top
+
+07:14:45.294 [main] DEBUG com.intuit.karate - response time in milliseconds: 516
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:46 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GHzPtt4NOSrRtK20xuW9M4A86qadco8bB6ky0Bfi%2FRL6Vbu1jo1gLesV8lTQQAuzOWs08Mx%2BV2dH1HIgdzPInYO%2FYisUuzQ7oddDMGJ0Xo2puh6JV5pFYAPMo44H0pJwAVRz%2F%2FYwPkJo"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=297
+1 < CF-RAY: 9e80b6d02b9ba4ee-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": [{"id": 1, "name": "Blue Top", "price": "Rs. 500", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 5, "name": "Winter Top", "price": "Rs. 600", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 6, "name": "Summer White Top", "price": "Rs. 400", "brand": "H&M", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 7, "name": "Madame Top For Women", "price": "Rs. 1000", "brand": "Madame", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 8, "name": "Fancy Green Top", "price": "Rs. 700", "brand": "Polo", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}, {"id": 11, "name": "Sleeves Printed Top - White", "price": "Rs. 499", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 12, "name": "Half Sleeves Top Schiffli Detailing - Pink", "price": "Rs. 359", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 13, "name": "Frozen Tops For Kids", "price": "Rs. 278", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 14, "name": "Full Sleeves Top Cherry - Pink", "price": "Rs. 679", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 15, "name": "Printed Off Shoulder Top - White", "price": "Rs. 315", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 16, "name": "Sleeves Top and Short - Blue & Pink", "price": "Rs. 478", "brand": "Babyhug", "category": {"usertype": {"usertype": "Kids"}, "category": "Dress"}}, {"id": 18, "name": "Little Girls Mr. Panda Shirt", "price": "Rs. 1200", "brand": "Kookie Kids", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 24, "name": "Colour Blocked Shirt \u2013 Sky Blue", "price": "Rs. 849", "brand": "Allen Solly Junior", "category": {"usertype": {"usertype": "Kids"}, "category": "Tops & Shirts"}}, {"id": 42, "name": "Lace Top For Women", "price": "Rs. 1400", "brand": "Mast & Harbour", "category": {"usertype": {"usertype": "Women"}, "category": "Tops"}}]}
+
+07:14:45.303 [main] INFO  com.intuit.karate - [print] Products found for keyword "top": 14 
+07:14:45.325 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/searchProduct
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 39
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+search_product=xyznonexistentproduct123
+
+07:14:45.795 [main] DEBUG com.intuit.karate - response time in milliseconds: 468
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:46 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: DELETE, PUT, POST, OPTIONS, GET
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oGK1VYK6Fr2%2BQqAxGS06%2FX2aQWidmqdp5bVDd4siXLVsDMifY1784OLSd%2F3oZCBzMatX%2FLGOwYs2eIiwu9R6wBq%2FObZi22sgDDIjenUU0%2FzO2lYiM0Rye0QG26AMxQ62kTbIRWDFWVaL"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=261
+1 < CF-RAY: 9e80b6d389b7e0d6-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "products": []}
+
+07:14:45.800 [main] INFO  com.intuit.karate - [print] Products found for unknown keyword: 0 
+07:14:46.150 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 325
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Put+User&email=karate_put_1775477686109%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=PutUser&company=Karate+Corp&address1=100+Test+Avenue&address2=Floor+2&country=India&zipcode=560001&state=Karnataka&city=Bangalore&mobile_number=9900000001
+
+07:14:46.639 [main] DEBUG com.intuit.karate - response time in milliseconds: 488
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:47 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=k%2B2utXhsIWMZgyfPckFoj8BqfBinjRu6bCGQhKorytZvWEH2ZZKPBvUOJPayb7Iyzp7zfYlFH9rxhuCvWa036h%2FKFN%2BZ607oxssUtGn5gUJNmDaYKC7eUhHPTJYNr2iQuvvRRWb1WH36"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=270
+1 < CF-RAY: 9e80b6d8bbd3d8bf-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:14:46.642 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_put_1775477686109@testkarate.com 
+07:14:46.649 [main] DEBUG com.intuit.karate - request:
+2 > PUT https://automationexercise.com/api/updateAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 334
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+name=Karate+Updated+User&email=karate_put_1775477686109%40testkarate.com&password=Karate%401234&title=Mr&birth_date=10&birth_month=5&birth_year=1992&firstname=Karate&lastname=Updated&company=Updated+Corp&address1=200+Updated+Street&address2=Suite+300&country=India&zipcode=400001&state=Maharashtra&city=Mumbai&mobile_number=9900000002
+
+07:14:46.988 [main] DEBUG com.intuit.karate - response time in milliseconds: 337
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:14:47 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: PUT, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZN6%2FYgppmRCrEguWy3PbDdoW1Ob%2BexKIJi0VyE%2FfpkmTSbKThh2sP1Ra7IrearwC5ZdiHiz3qP8k8QD7NFaoxR%2B%2BwH9BPSrxmA%2BIkNXReGZNxQU89RxU1cuVLnrY3dLeaUMs3Qx0GbzR"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=127
+2 < CF-RAY: 9e80b6dbce487462-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "User updated!"}
+
+07:14:46.991 [main] INFO  com.intuit.karate - [print] PUT: user updated successfully 
+07:14:46.994 [main] DEBUG com.intuit.karate - request:
+3 > DELETE https://automationexercise.com/api/deleteAccount
+3 > Content-Type: application/x-www-form-urlencoded
+3 > Content-Length: 70
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+email=karate_put_1775477686109%40testkarate.com&password=Karate%401234
+
+07:14:47.483 [main] DEBUG com.intuit.karate - response time in milliseconds: 488
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:14:48 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, OPTIONS
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0CjVjrT2GbeZbRUQwJqbMTz7Ng42rg7%2FFX1rmP8NP6uzkIT0TIdcVoj4b5Fe0QPKDgmRyCHa4AoAsk7PqZ26jAgPuYLRACAHYwiOBVxUwL6PHb0y2uCXZaUO5MYj69c7cBzyP42a3sZk"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=8,cfOrigin;dur=271
+3 < CF-RAY: 9e80b6ddfac331e3-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:14:47.486 [main] INFO  com.intuit.karate - [print] Cleanup: user deleted → karate_put_1775477686109@testkarate.com 
+07:14:47.937 [main] DEBUG com.intuit.karate - request:
+1 > POST https://automationexercise.com/api/createAccount
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 331
+1 > Host: automationexercise.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+1 > Accept-Encoding: gzip,deflate
+name=Karate+Delete+User&email=karate_del_1775477687886%40testkarate.com&password=Delete%401234&title=Mrs&birth_date=20&birth_month=8&birth_year=1990&firstname=Karate&lastname=Delete&company=Delete+Corp&address1=300+Remove+Road&address2=&country=United+States&zipcode=10001&state=New+York&city=New+York+City&mobile_number=1234567890
+
+07:14:48.230 [main] DEBUG com.intuit.karate - response time in milliseconds: 291
+1 < 200
+1 < Date: Mon, 06 Apr 2026 12:14:49 GMT
+1 < Content-Type: text/html; charset=utf-8
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < vary: Accept,Cookie,Accept-Encoding
+1 < referrer-policy: same-origin
+1 < x-frame-options: DENY
+1 < x-content-type-options: nosniff
+1 < allow: POST, OPTIONS
+1 < x-powered-by: Phusion Passenger(R) 6.1.2
+1 < status: 200 OK
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=V%2B6Ag9Dp%2BnOXbsSaNdYRQWUGo1%2BPXNe9ZLCMquingzHjB%2BPQLK1P9fXoiDDO5vF1dOyHD5iENRQUWwvbyB%2FMdAuan0XhXnu4INYMZpquFNjvyDyqaqkdbblPlmw0TZvffuKEWoZwY0fJ"}]}
+1 < Server: cloudflare
+1 < cf-cache-status: DYNAMIC
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=4,cfOrigin;dur=81
+1 < CF-RAY: 9e80b6e3ee875593-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 201, "message": "User created!"}
+
+07:14:48.232 [main] INFO  com.intuit.karate - [print] Setup: user created → karate_del_1775477687886@testkarate.com 
+07:14:48.235 [main] DEBUG com.intuit.karate - request:
+2 > DELETE https://automationexercise.com/api/deleteAccount
+2 > Content-Type: application/x-www-form-urlencoded
+2 > Content-Length: 70
+2 > Host: automationexercise.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+2 > Accept-Encoding: gzip,deflate
+email=karate_del_1775477687886%40testkarate.com&password=Delete%401234
+
+07:14:48.729 [main] DEBUG com.intuit.karate - response time in milliseconds: 492
+2 < 200
+2 < Date: Mon, 06 Apr 2026 12:14:49 GMT
+2 < Content-Type: text/html; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < vary: Accept,Cookie,Accept-Encoding
+2 < referrer-policy: same-origin
+2 < x-frame-options: DENY
+2 < x-content-type-options: nosniff
+2 < allow: DELETE, OPTIONS
+2 < x-powered-by: Phusion Passenger(R) 6.1.2
+2 < status: 200 OK
+2 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5fn4RN8UsgrNKDpiqTvo07C9d94%2FDYRfp0y%2FqbWfQpuekf9iMe%2BMJ7htd8iVuwbL6QfNoEBFD5Cd2%2FanldNsCTHDWzG7%2FdyzW1V2ZmjlGUf7SyIUyGp1dRy5fVWywu%2F8WGuwKsEfZgNU"}]}
+2 < Server: cloudflare
+2 < cf-cache-status: DYNAMIC
+2 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+2 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+2 < Server-Timing: cfEdge;dur=5,cfOrigin;dur=278
+2 < CF-RAY: 9e80b6e5cbe5fdc9-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 200, "message": "Account deleted!"}
+
+07:14:48.731 [main] INFO  com.intuit.karate - [print] DELETE: user account deleted successfully 
+07:14:48.734 [main] DEBUG com.intuit.karate - request:
+3 > GET https://automationexercise.com/api/getUserDetailByEmail?email=karate_del_1775477687886%40testkarate.com
+3 > Host: automationexercise.com
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.13)
+3 > Accept-Encoding: gzip,deflate
+
+
+07:14:49.019 [main] DEBUG com.intuit.karate - response time in milliseconds: 285
+3 < 200
+3 < Date: Mon, 06 Apr 2026 12:14:49 GMT
+3 < Content-Type: text/html; charset=utf-8
+3 < Transfer-Encoding: chunked
+3 < Connection: keep-alive
+3 < vary: Accept,Cookie,Accept-Encoding
+3 < referrer-policy: same-origin
+3 < x-frame-options: DENY
+3 < x-content-type-options: nosniff
+3 < allow: DELETE, PUT, POST, OPTIONS, GET
+3 < x-powered-by: Phusion Passenger(R) 6.1.2
+3 < status: 200 OK
+3 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0Z7%2FwdJNYkKRFRDAFZKY7lznE5%2FOkdXtLvMOP5RGJqEJizMshr15IkNyzrhO1vrTqDdVhNZe6xG89dKwmncibwaItPLgKczNZUQCXj6wCezQ5uC8VC5w0g8ZvzVYh%2BS5kUPsVer72dkw"}]}
+3 < Server: cloudflare
+3 < cf-cache-status: DYNAMIC
+3 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+3 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+3 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=77
+3 < CF-RAY: 9e80b6e8db93a3df-MIA
+3 < alt-svc: h3=":443"; ma=86400
+{"responseCode": 404, "message": "Account not found with this email, try another email!"}
+
+07:14:49.021 [main] INFO  com.intuit.karate - [print] Verification: account confirmed deleted (responseCode 404) 
